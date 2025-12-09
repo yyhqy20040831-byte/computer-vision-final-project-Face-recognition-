@@ -18,3 +18,20 @@ project/
 ├── trainer/
 │   └── trainer.yml         # 训练生成的模型文件
 └── README.md               # 项目说明文档
+
+
+
+method of application
+
+1：Place the training images in the "data/jm/" folder.
+2. Image naming format: [ID].[extension] (e.g., 1.jpg, 2.png)
+3. Each ID represents one person. Use multiple images to improve the recognition accuracy.
+
+Run the training script to generate the recognition model
+
+After the training is completed, a trainer.yml file will be generated in the "trainer/" folder.
+
+Run the recognition script to test face recognition
+
+
+
